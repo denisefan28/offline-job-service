@@ -1,0 +1,24 @@
+# Flask and Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+gunicorn==21.2.0
+
+# Redis and Job Queue
+redis==5.0.1
+rq==1.15.1
+rq-scheduler==0.13.1
+
+# Cron parsing
+croniter==2.0.1
+
+# Configuration
+PyYAML==6.0.1
+
+# Microsoft Authentication (optional)
+msal==1.26.0
+
+# SharePoint Integration (optional)
+Office365-REST-Python-Client==2.5.3
+
+# Utilities
+python-dateutil==2.8.2
